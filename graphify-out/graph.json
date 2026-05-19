@@ -1,0 +1,182 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "AfterLoginF.php",
+      "file_type": "code",
+      "source_file": "Library managament System/AfterLoginF.php",
+      "source_location": "L1",
+      "id": "library_managament_system_afterloginf_php",
+      "community": 1,
+      "norm_label": "afterloginf.php"
+    },
+    {
+      "label": "logout2.php",
+      "file_type": "code",
+      "source_file": "Library managament System/logout2.php",
+      "source_location": "L1",
+      "id": "library_managament_system_logout2_php",
+      "community": 2,
+      "norm_label": "logout2.php"
+    },
+    {
+      "label": "AfterLoginS.php",
+      "file_type": "code",
+      "source_file": "Library managament System/AfterLoginS.php",
+      "source_location": "L1",
+      "id": "library_managament_system_afterlogins_php",
+      "community": 3,
+      "norm_label": "afterlogins.php"
+    },
+    {
+      "label": "logout1.php",
+      "file_type": "code",
+      "source_file": "Library managament System/logout1.php",
+      "source_location": "L1",
+      "id": "library_managament_system_logout1_php",
+      "community": 4,
+      "norm_label": "logout1.php"
+    },
+    {
+      "label": "CreateBorrower.php",
+      "file_type": "code",
+      "source_file": "Library managament System/CreateBorrower.php",
+      "source_location": "L1",
+      "id": "library_managament_system_createborrower_php",
+      "community": 5,
+      "norm_label": "createborrower.php"
+    },
+    {
+      "label": "StudentLogin.php",
+      "file_type": "code",
+      "source_file": "Library managament System/StudentLogin.php",
+      "source_location": "L1",
+      "id": "library_managament_system_studentlogin_php",
+      "community": 6,
+      "norm_label": "studentlogin.php"
+    },
+    {
+      "label": "borrower_id.php",
+      "file_type": "code",
+      "source_file": "Library managament System/borrower_id.php",
+      "source_location": "L1",
+      "id": "library_managament_system_borrower_id_php",
+      "community": 7,
+      "norm_label": "borrower_id.php"
+    },
+    {
+      "label": "Book_Title.php",
+      "file_type": "code",
+      "source_file": "Library managament System/Book_Title.php",
+      "source_location": "L1",
+      "id": "library_managament_system_book_title_php",
+      "community": 8,
+      "norm_label": "book_title.php"
+    },
+    {
+      "label": "logout.php",
+      "file_type": "code",
+      "source_file": "Library managament System/logout.php",
+      "source_location": "L1",
+      "id": "library_managament_system_logout_php",
+      "community": 9,
+      "norm_label": "logout.php"
+    },
+    {
+      "label": "ByAuthor.php",
+      "file_type": "code",
+      "source_file": "Library managament System/ByAuthor.php",
+      "source_location": "L1",
+      "id": "library_managament_system_byauthor_php",
+      "community": 10,
+      "norm_label": "byauthor.php"
+    },
+    {
+      "label": "BookReturn.php",
+      "file_type": "code",
+      "source_file": "Library managament System/BookReturn.php",
+      "source_location": "L1",
+      "id": "library_managament_system_bookreturn_php",
+      "community": 11,
+      "norm_label": "bookreturn.php"
+    },
+    {
+      "label": "ByISBN.php",
+      "file_type": "code",
+      "source_file": "Library managament System/ByISBN.php",
+      "source_location": "L1",
+      "id": "library_managament_system_byisbn_php",
+      "community": 12,
+      "norm_label": "byisbn.php"
+    },
+    {
+      "label": "StudentDetails.php",
+      "file_type": "code",
+      "source_file": "Library managament System/StudentDetails.php",
+      "source_location": "L1",
+      "id": "library_managament_system_studentdetails_php",
+      "community": 13,
+      "norm_label": "studentdetails.php"
+    },
+    {
+      "label": "StaffLogin.php",
+      "file_type": "code",
+      "source_file": "Library managament System/StaffLogin.php",
+      "source_location": "L1",
+      "id": "library_managament_system_stafflogin_php",
+      "community": 14,
+      "norm_label": "stafflogin.php"
+    },
+    {
+      "label": "connect.inc.php",
+      "file_type": "code",
+      "source_file": "Library managament System/connect.inc.php",
+      "source_location": "L1",
+      "id": "library_managament_system_connect_inc_php",
+      "community": 15,
+      "norm_label": "connect.inc.php"
+    },
+    {
+      "label": "Cupdated.php",
+      "file_type": "code",
+      "source_file": "Library managament System/Cupdated.php",
+      "source_location": "L1",
+      "id": "library_managament_system_cupdated_php",
+      "community": 16,
+      "norm_label": "cupdated.php"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 0,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Library_management_system",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "library_management_system_readme_library_management_system",
+      "community": 0,
+      "norm_label": "library_management_system"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "library_management_system_readme_library_management_system",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
